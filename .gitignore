@@ -141,3 +141,15 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Environment files (NEVER commit these)
+.env
+server/.env
+client/.env
+
+# Build output
+client/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
