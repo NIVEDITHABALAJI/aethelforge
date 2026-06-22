@@ -1,0 +1,54 @@
+.interview-page { max-width: 800px; }
+.field-label { font-size: 13px; color: var(--text-secondary); font-weight: 500; display: block; margin-bottom: 8px; }
+.role-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+.role-card {
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  padding: 16px 12px; border-radius: var(--radius); border: 1px solid var(--border);
+  background: transparent; color: var(--text-secondary); cursor: pointer; transition: all .15s;
+}
+.role-card:hover { border-color: var(--accent); color: var(--accent); background: rgba(167,139,250,0.05); }
+.role-card.active { border-color: var(--accent); background: rgba(167,139,250,0.1); color: var(--accent); }
+.role-icon { font-size: 24px; }
+.role-label { font-size: 13px; text-align: center; line-height: 1.4; }
+.level-toggle { display: flex; gap: 8px; }
+.level-btn { flex: 1; padding: 10px; border-radius: var(--radius); border: 1px solid var(--border); background: transparent; color: var(--text-secondary); cursor: pointer; transition: all .15s; }
+.level-btn.active { border-color: var(--accent); background: rgba(167,139,250,0.1); color: var(--accent); }
+
+.interview-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.interview-header h2 { font-size: 22px; }
+.q-progress { display: flex; gap: 8px; }
+.q-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.1); border: 1px solid var(--border); transition: all .3s; }
+.q-dot.done { background: var(--green); border-color: var(--green); }
+.q-dot.current { background: var(--accent); border-color: var(--accent); }
+
+.question-card { margin-bottom: 1.5rem; }
+.q-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.q-num { font-size: 13px; color: var(--text-muted); }
+.q-text { font-size: 18px; font-family: 'Cormorant Garamond', serif; color: var(--text-primary); line-height: 1.5; margin-bottom: 1rem; }
+.hint-box { background: rgba(167,139,250,0.06); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; font-size: 13px; color: var(--text-secondary); }
+
+.answer-area { display: flex; flex-direction: column; gap: 10px; margin-bottom: 1.5rem; }
+
+.prev-feedbacks h3 { font-size: 16px; margin-bottom: 1rem; }
+.prev-feedback-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; margin-bottom: 10px; }
+.prev-q { font-size: 13px; color: var(--text-primary); margin-bottom: 4px; }
+.prev-score { font-size: 13px; color: var(--text-secondary); margin-bottom: 4px; }
+.prev-tip { font-size: 13px; color: var(--text-secondary); font-style: italic; }
+
+.result-header-card { display: flex; align-items: center; gap: 2rem; margin-bottom: 1.5rem; }
+.big-score { font-size: 56px; font-weight: 600; line-height: 1; }
+.score-desc { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+.score-verdict { font-size: 15px; color: var(--text-secondary); }
+
+.feedbacks-list { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.5rem; }
+.feedback-detail { }
+.fd-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; gap: 12px; }
+.fd-q { font-size: 15px; color: var(--text-primary); font-family: 'Cormorant Garamond', serif; line-height: 1.4; }
+.fd-score { font-size: 20px; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.fd-answer { font-size: 13px; color: var(--text-secondary); background: rgba(255,255,255,0.03); border-radius: 8px; padding: 10px; margin-bottom: 12px; line-height: 1.6; }
+.fd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 12px; }
+.fd-section-title { font-size: 13px; font-weight: 500; margin-bottom: 6px; }
+.fd-grid ul { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.fd-grid li { font-size: 13px; color: var(--text-secondary); padding-left: 10px; position: relative; }
+.fd-grid li::before { content: '•'; position: absolute; left: 0; color: var(--accent); }
+.model-answer { font-size: 13px; color: var(--text-secondary); background: rgba(29,158,117,0.05); border: 1px solid rgba(29,158,117,0.15); border-radius: 8px; padding: 10px; line-height: 1.6; }
